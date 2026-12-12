@@ -12,7 +12,7 @@
 
 | 平台 | 方式 |
 | --- | --- |
-| Android | [SaliemHan-v1.7.4.apk](../../releases/latest)（约 98 MB，含两套离线语音模型） |
+| Android | [SaliemHan-v1.7.4.apk](https://github.com/AstanaAaa/SaliemHan/releases/latest)（约 98 MB，含两套离线语音模型） |
 | iPhone / iPad | 用 Safari 打开 **https://astanaaaa.github.io/SaliemHan/** |
 | 电脑 | 打开上面的网页版即可 |
 
