@@ -1,0 +1,14 @@
+# Build outputs
+app/.gradle/
+app/build/
+app/app/build/
+app/local.properties
+*.apk
+*.onnx
+app/app/src/main/assets/piper/
+app/app/src/main/assets/piper_zh/
+
+# Secrets
+server/**/function-config*.json
+server/**/deploy.py
+.DS_Store

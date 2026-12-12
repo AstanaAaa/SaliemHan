@@ -1,0 +1,53 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.astana.hanhak'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.astana.hanhak"
+        minSdk 24
+        targetSdk 34
+        versionCode 12
+        versionName "1.7.4"
+        multiDexEnabled true
+
+        // 默认只打真机需要的 ABI；模拟器测试时用 -Pabis=x86_64
+        def abis = project.hasProperty('abis')
+                ? project.property('abis').split(',') as List
+                : ['arm64-v8a', 'armeabi-v7a']
+        ndk {
+            abiFilters.addAll(abis)
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    packaging {
+        jniLibs {
+            useLegacyPackaging false
+        }
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    implementation files('libs/sherpa-onnx.aar')
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:2.0.21'
+}
