@@ -5,10 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
 <meta name="theme-color" content="#0E6157">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SaliemHan!（你好哈）">
+<meta name="application-name" content="SaliemHan!（你好哈）">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="format-detection" content="telephone=no">
 <link rel="icon" href="data:,">
-<title>SaliemHan! · 汉哈翻译</title>
+<title>SaliemHan!（你好哈） · 汉哈翻译</title>
 <style>
   :root{
     --bg:#F6F1E8;
@@ -46,6 +48,7 @@
   .brand{display:flex;align-items:baseline;gap:8px;min-width:0}
   .brand b{font-size:18px;letter-spacing:.01em;font-weight:700;white-space:nowrap}
   .brand b i{color:var(--accent);font-style:normal;margin:0 2px}
+  .brand b .brand-cn{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:0;margin-left:1px}
   .brand span{font-size:11px;color:var(--muted);white-space:nowrap}
   .badge{
     font-size:11px;color:var(--accent);background:var(--accent-soft);
@@ -58,11 +61,15 @@
     box-shadow:0 4px 12px rgba(36,86,74,.18);
   }
   .dl-btn:active{transform:scale(.97)}
-  @media (max-width:390px){
+  @media (max-width:430px){
     .topbar{padding-left:14px;padding-right:14px}
-    .brand b{font-size:17px}
-    .brand span{display:none}
+    .brand b{font-size:16px}
+    .brand b .brand-cn{font-size:11px}
+    .brand > span{display:none}
     .dl-btn{font-size:11px;padding:6px 8px}
+  }
+  @media (max-width:390px){
+    .badge{display:none}
   }
 
   /* ---------- 视图 ---------- */
@@ -305,6 +312,7 @@
   .lm-card{width:100%;max-width:380px;text-align:center}
   .lm-logo{font-size:34px;font-weight:700;letter-spacing:2px;color:var(--ink);margin-bottom:10px}
   .lm-logo i{font-style:normal;font-size:20px;color:#A8875B;margin:0 6px;vertical-align:middle}
+  .lm-logo .lm-cn{font-size:15px;font-weight:600;color:var(--muted);letter-spacing:0;margin-left:2px}
   .lm-title{font-size:19px;font-weight:600;color:var(--ink);margin-bottom:6px}
   .lm-sub{font-size:11.5px;color:#A79E8E;margin-bottom:22px;line-height:1.6}
   .lm-btn{
@@ -509,12 +517,12 @@
 
   <header class="topbar">
     <div class="brand">
-      <b>SaliemHan!</b>
+      <b>SaliemHan!<span class="brand-cn">（你好哈）</span></b>
       <span id="brandSub">汉哈翻译</span>
     </div>
     <div class="topbar-right">
       <div class="badge" id="envBadge">托特文</div>
-      <a class="dl-btn" id="androidDl" href="SaliemHan-v1.7.4.apk" download>安卓版 APK</a>
+      <a class="dl-btn" id="androidDl" href="SaliemHan-v1.7.5.apk" download>安卓版 APK</a>
     </div>
   </header>
 
@@ -740,8 +748,8 @@
         <div class="card">
           <div class="field">
             <div class="sub" style="margin:0;line-height:1.8">
-              <span id="verLabel">SaliemHan! v1.7.4</span><br>
-              SaliemHan! 的名字来自哈萨克语 Сәлем（你好）和汉语的“汉”。<br>
+              <span id="verLabel">SaliemHan!（你好哈） v1.7.5</span><br>
+              中文名「你好哈！」：Saliem（Сәлем）是哈萨克语“你好”，Han 对应汉语的“汉”，也呼应哈萨克人名后缀“хан”。<br>
               双向翻译：中文 ⇄ 哈萨克语（托特文 / 西里尔文），两种方向的译文都能朗读。<br>
               默认走内置的公益转发（Key 在服务器上，手机里没有，装好就能用）<span id="aboutOwnKey">；也可以切到自己的 DeepSeek Key</span>。<br>
               翻过的句子会存在本机，同一句再翻直接出结果，不重复调接口；连点按钮也只发一次请求。<br><span id="aboutOwnKeyNote">自己的 Key 只连 DeepSeek 官方接口，地址和模型写死，没有别家的选项；请求在后台线程发，等结果时界面不会卡。<br></span>
@@ -777,7 +785,7 @@
 
 <div id="langModal" class="langmodal">
   <div class="lm-card">
-    <div class="lm-logo">SaliemHan!</div>
+    <div class="lm-logo">SaliemHan!<span class="lm-cn">（你好哈）</span></div>
     <div class="lm-title">选择界面语言</div>
     <div class="lm-sub">Интерфейс тілін таңдаңыз · تىلدى تاڭداڭىز</div>
     <button class="lm-btn" data-lang="zh"><b>汉语</b><span>中文界面</span></button>
@@ -2168,7 +2176,7 @@ function bind() {
     const c = state.current;
     if (!c) return;
     const body = c.dir === "kk2zh" ? c.src + "\n\n" + c.out : c.tote + "\n\n" + c.src;
-    shareText(body + "\n\n—— SaliemHan! 汉哈翻译");
+    shareText(body + "\n\n—— SaliemHan!（你好哈）· 汉哈翻译");
   };
 
   // 设置

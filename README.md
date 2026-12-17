@@ -1,6 +1,6 @@
-# SaliemHan!哈汉汉哈中哈可发音翻译软件
+# SaliemHan!（你好哈）——哈汉汉哈中哈可发音翻译软件
 
-**中文 ⇄ 哈萨克语双向翻译。安卓可离线朗读，iPhone / 电脑打开网页就能用。**
+**中文 ⇄ 哈萨克语双向翻译。中文名「你好哈！」——安卓可离线朗读，iPhone / 电脑打开网页就能用。**
 
 不用注册，也不用填 API Key。翻译请求走项目自带的转发服务，额度由作者承担。
 
@@ -12,7 +12,7 @@ SaliemHan! 想解决的不只是“看懂”，还有“怎么读出来”。
 
 哈萨克语有托特文和西里尔文两套常见写法：前者是新疆日常使用的阿拉伯字母，后者在哈萨克斯坦和中亚更通行。很多翻译工具只支持后者。SaliemHan! 两种字母都支持，界面也有汉语、西里尔哈语、阿拉伯哈语三套。它不替代语言学习，只是在日常沟通和母语传承之间，补一个能出声的入口。
 
-> `Saliem` 来自哈萨克语 **Сәлем**（你好），`Han` 同时对应汉语的“汉”和哈萨克人名后缀“хан”。
+> **中文名「你好哈！」**：`Saliem` 来自哈萨克语 **Сәлем**（你好），`Han` 对应汉语的“汉”，也呼应哈萨克人名后缀“хан”。
 
 ---
 
@@ -20,7 +20,7 @@ SaliemHan! 想解决的不只是“看懂”，还有“怎么读出来”。
 
 | 平台 | 方式 |
 | --- | --- |
-| Android | [SaliemHan-v1.7.4.apk](https://github.com/AstanaAaa/SaliemHan/releases/latest)（约 98 MB，含两套离线语音模型） |
+| Android | [SaliemHan-v1.7.5.apk](https://github.com/AstanaAaa/SaliemHan/releases/latest)（约 98 MB，含两套离线语音模型） |
 | iPhone / iPad | 用 Safari 打开 **https://astanaaaa.github.io/SaliemHan/** |
 | 电脑 | 打开上面的网页版即可 |
 

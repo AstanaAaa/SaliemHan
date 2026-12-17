@@ -10,8 +10,8 @@ android {
         applicationId "com.astana.hanhak"
         minSdk 24
         targetSdk 34
-        versionCode 12
-        versionName "1.7.4"
+        versionCode 13
+        versionName "1.7.5"
         multiDexEnabled true
 
         // 默认只打真机需要的 ABI；模拟器测试时用 -Pabis=x86_64
