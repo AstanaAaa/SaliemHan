@@ -44,6 +44,12 @@ SaliemHan! 想解决的不只是“看懂”，还有“怎么读出来”。
 | Android | `kk_KZ-iseke-x_low`（男声，16kHz） | `zh_CN-xiao_ya-medium-int8`（女声，22.05kHz） | 模型内置，断网可读；首次各解压约 44MB / 20MB，之后基本即时；语速可调，可试听 |
 | Web | Edge TTS Aigul | Edge TTS Xiaoxiao | 不用下载模型；翻译后预取首句，同一句只合成一次，首次约 1–2 秒 |
 
+## SaliemScript · 离线文字转写
+
+独立 [JavaScript 模块](shared/saliem-script.mjs) 提供西里尔文与老哈文双向转写。无需密钥、网络或第三方依赖。当前保留 v1.7.5 行为，网页和安卓仍运行原有代码。
+
+在仓库根目录执行 `node scripts/check-roundtrip.mjs` 可复现 12 组案例。详见[使用与贡献指南](shared/README.md)及[第一阶段错误分析](reports/saliem-script-phase1.md)。
+
 ## 目录结构
 
 ```
